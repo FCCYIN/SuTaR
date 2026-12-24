@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv*/
+/runs/
+/checkpoints/
+/models/
+/datasets/
+*.safetensors
+*.pth
+*.pt
+*.log
+.*_run.json
+/third_party/*
+!/third_party/.gitkeep
