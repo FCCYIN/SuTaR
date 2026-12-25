@@ -2,7 +2,7 @@
 
 **Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models**
 
-[Quick start](#quick-start) · [Model weights](#model-weights) · [Reproduce the experiments](#reproduce-the-experiments) · [Demos](https://fccyin.github.io/sutar-project/#demos) · [UniVTAC benchmark](https://github.com/univtac/UniVTAC)
+[Paper](https://arxiv.org/abs/2612.40558) · [Quick start](#quick-start) · [Model weights](#model-weights) · [Reproduce the experiments](#reproduce-the-experiments) · [Demos](https://fccyin.github.io/sutar-project/#demos) · [UniVTAC benchmark](https://github.com/univtac/UniVTAC)
 
 SuTaR adapts SmolVLA and GR00T N1.7-3B to use fingertip tactile images in contact-rich tasks. This repository contains the policy server, the UniVTAC evaluation client, and the training code.
 
@@ -74,3 +74,17 @@ The table reports mean success across six simulation tasks (100 trials per metho
 SuTaR gives tactile adapters explicit residual targets during post-training. A surrogate predicts how candidate residuals change the policy’s flow velocity. The policy checks the selected candidate in a second forward pass under the same observations, noise, and flow time. Residuals that pass the error-reduction threshold become adapter targets. The deployed policy runs with the adapters and without the surrogate or search.
 
 See the [license](LICENSE) and [upstream attributions](ATTRIBUTIONS.md).
+
+## Citation
+
+```bibtex
+@misc{yin2026sutarsurrogateguidedtactileresidual,
+  title         = {{SuTaR}: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models},
+  author        = {Bo Yin and Jingyun Chang and Yifan Chen and Kaiyou Song},
+  year          = {2026},
+  eprint        = {2612.40558},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.40558}
+}
+```
